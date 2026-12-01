@@ -1,1 +1,1 @@
-# all-writeups
+# HackSmarter Labs
